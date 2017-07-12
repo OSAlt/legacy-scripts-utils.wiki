@@ -1,3 +1,3 @@
 Welcome to the scripts-utils wiki!
 
-[Queries](queries)
+[Query-DB](queries)
